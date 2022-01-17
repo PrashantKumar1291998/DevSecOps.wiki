@@ -12,4 +12,22 @@ Execute
 chmod +x directory-traversal
 ./directory-traversal
 ```
+
 [[images/1.png]]
+
+
+Then,
+
+Let's check it using curl
+
+
+[[images/2.png]]
+
+
+
+[[images/3.png]]
+
+
+
+[[images/4.png]]
+
