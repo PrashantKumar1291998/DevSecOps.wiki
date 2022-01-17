@@ -29,5 +29,5 @@ Let's check it using curl
 
 
 
-[[images/4.png]]
+[[images/5.png]]
 
