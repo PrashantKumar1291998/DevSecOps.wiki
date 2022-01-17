@@ -22,6 +22,16 @@ Then,
 Let's check it using curl
 
 
+[[images/2.png]]
+
+
+
+[[images/3.png]]
+
+
+
+[[images/5.png]]
+
 
 ## 3.Setup nginx as webserver and customize the configuration to stop directory traversal.
 
