@@ -12,3 +12,4 @@ Execute
 chmod +x directory-traversal
 ./directory-traversal
 ```
+[[1.png]]
