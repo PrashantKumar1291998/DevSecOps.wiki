@@ -4,7 +4,7 @@
 
 ## Problem Statement 1
 
-Deploy a NodeJS based application on the provided server.
+1. Deploy a NodeJS based application on the provided server.
 
 
 Step 1
@@ -137,9 +137,9 @@ Check the terminal window of the evil server. Can you see the contents of the se
 [[images/lab2/16.png]]
 
 
-## Problem Statement 1
+## Problem Statement 2
 
-Remediate the application for the XSS prevention.
+2. Remediate the application for the XSS prevention.
 
 Step 1:
 
