@@ -18,7 +18,7 @@ chmod +x directory-traversal
 ./directory-traversal
 ```
 
-[[images/10.png]]
+[[images/4.png]]
 
 ## 2.Try to list out the directory content if we are able to list it or not.
 
@@ -26,7 +26,6 @@ chmod +x directory-traversal
 
 Execute
 ```
-chmod +x directory-traversal
 ./directory-traversal
 ```
 
