@@ -1,10 +1,12 @@
-# Lab01
+# Lab 01
 
 ## Instructions to Perform this Lab
 
-## 1. On the provided server, download the provided application binary and run it as a service.
+## Problem Statement 1
 
-### Step 1
+1. On the provided server, download the provided application binary and run it as a service.
+
+Step 1
 
 Once you have downloaded the binary **directory-traversal**
 
@@ -19,9 +21,13 @@ chmod +x directory-traversal
 
 [[images/4.png]]
 
-## 2.Try to list out the directory content if we are able to list it or not.
 
-### Step 1
+## Problem Statement 2
+
+
+2.Try to list out the directory content if we are able to list it or not.
+
+Step 1
 
 Execute
 ```
@@ -30,7 +36,7 @@ Execute
 
 [[images/5.png]]
 
-### Step 2
+Step 2
 
 Execute command to check /etc/passwd file
 
@@ -50,14 +56,15 @@ curl localhost:3000/../../etc/login.defs
 
 [[images/9.png]]
 
+## Problem Statement 3
 
-## 3.Setup nginx as webserver and customize the configuration to stop directory traversal.
+3.Setup nginx as webserver and customize the configuration to stop directory traversal.
 
 
+## Problem Statement 4
+4.Deploy the patched version of the application and remove nginx from in-between
 
-## 4.Deploy the patched version of the application and remove nginx from in-between
-
-### Step 1
+Step 1
 
 Download the new pacthed version.
 
@@ -69,7 +76,7 @@ chmod +x directory-traversal-patched
 
 [[images/12.png]]
 
-### Step 2
+Step 2
 
 Then lets execute the previous curl command.
 
@@ -102,9 +109,12 @@ Let's check the application response
 [[images/15.png]]
 
 
-## 5.Install MySQL on the same server for SQL-based applications.
+## Problem Statement 5
 
-### Step 1: Setup mysql using docker
+
+5. Install MySQL on the same server for SQL-based applications.
+
+Step 1: Setup mysql using docker
 
 ```
 docker run --name -p 3306:3306 -e MYSQL_ROOT_PASSWORD=password mysql
@@ -151,9 +161,13 @@ VALUES ("admin", "root");
 
 You have set up the mysql
 
-## 6. Setup SQL-based application and try to inject SQL query.
 
-### Step1
+## Problem Statement 6
+
+
+6. Setup SQL-based application and try to inject SQL query.
+
+Step1
 
 Download the application and change permission .
 
@@ -195,7 +209,7 @@ Save the file and run the application
 ./sql-app
 ```
 
-### Step 2
+Step 2
 
 In your browser hit 
 
@@ -208,7 +222,7 @@ Use your username and password
 [[images/23.png]]
 
 
-### Step 3 
+Step 3 
 
 Now try to login with username=opstree password=pass1' or 1=1
 
@@ -217,9 +231,12 @@ You will be able to login
 [[images/24.png]]
 
 
-## 6. To remediate SQL injection-based application, deploy the patch version of it.
+## Problem Statement 7
 
-### Step 1
+
+7. To remediate SQL injection-based application, deploy the patch version of it.
+
+Step 1
 
 Download the pached application
 
