@@ -19,7 +19,7 @@ First install openjdk-11-jdk
 sudo apt-get install openjdk-11-jdk -y
 ```
 
-[[images/lab3/1.png]]
+[[images/lab4/1.png]]
 
 
 
@@ -29,7 +29,7 @@ Then install maven
 sudo apt-get install maven -y
 ```
 
-[[images/lab3/2.png]]
+[[images/lab4/2.png]]
 
 
 Let's clone the repository spring3hibernate
@@ -39,7 +39,7 @@ git clone https://github.com/opstree/spring3hibernate.git
 ```
 
 
-[[images/lab3/3.png]]
+[[images/lab4/3.png]]
 
 Step 2:
 
@@ -53,10 +53,10 @@ mvn compile
 
 It will start downloading all dependencies added in pom.xml
 
-[[images/lab3/4.png]]
+[[images/lab4/4.png]]
 
 
-[[images/lab3/5.png]]
+[[images/lab4/5.png]]
 
 
 
@@ -79,11 +79,11 @@ Second command add its path to environment so you can execute it
 eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv)"
 ```
 
-[[images/lab3/6.png]]
+[[images/lab4/6.png]]
 
 
 
-[[images/lab3/7.png]]
+[[images/lab4/7.png]]
 
 
 Install owasp-dependency using command
@@ -93,10 +93,10 @@ brew install dependency-check
 ```
 
 
-[[images/lab3/8.png]]
+[[images/lab4/8.png]]
 
 
-[[images/lab3/9.png]]
+[[images/lab4/9.png]]
 
 
 Execute to check help option of dependency-check
@@ -105,7 +105,7 @@ Execute to check help option of dependency-check
 dependency-check -h
 ```
 
-[[images/lab3/10.png]]
+[[images/lab4/10.png]]
 
 
 Dependency check always check for update with entral database until explicilty skipped it with --noupdate.
@@ -122,11 +122,11 @@ dependency-check --project "Spring 3" --scan "spring3hibernate"
 
 ```
 
-[[images/lab3/11.png]]
+[[images/lab4/11.png]]
 
 
 
-[[images/lab3/12.png]]
+[[images/lab4/12.png]]
 
 
 After database update is performed. 
@@ -167,19 +167,19 @@ https://jeremylong.github.io/DependencyCheck/analyzers/index.html
 mvn package
 ```
 
-[[images/lab3/13.png]]
+[[images/lab4/13.png]]
 
 
 
 
-[[images/lab3/15.png]]
+[[images/lab4/15.png]]
 
 
 
 Artifact is create in target directory
 
 
-[[images/lab3/14.png]]
+[[images/lab4/14.png]]
 
 
 Let's execute the scan
@@ -188,18 +188,18 @@ Let's execute the scan
 dependency-check --project "spring3hibernate" --scan  spring3hibernate/ --format HTML
 ```
 
-[[images/lab3/16.png]]
+[[images/lab4/16.png]]
 
 As you can see it has picked archive analyzer to scan our war file
 
-[[images/lab3/17.png]]
+[[images/lab4/17.png]]
 
 
 Let's see the html report
 
 
-[[images/lab3/18.png]]
+[[images/lab4/18.png]]
 
 
 
-[[images/lab3/19.png]]
+[[images/lab4/19.png]]
